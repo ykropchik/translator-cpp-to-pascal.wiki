@@ -6,4 +6,4 @@
 4. [Модель состояний задач](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Модель-состояния-задач)
 5. [Спецификация требований к программному обеспечению](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Software-requirements-specification)
 6. Архитектура проекта
-7. [Метрики проекта]
+7. [Метрики проекта](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Метрики-проекта)
