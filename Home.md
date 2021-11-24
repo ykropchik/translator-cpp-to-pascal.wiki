@@ -7,3 +7,4 @@
 5. [Спецификация требований к программному обеспечению](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Software-requirements-specification)
 6. Архитектура проекта
 7. [Метрики проекта](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Метрики-проекта)
+8. [Рекомендации по кодированию](https://github.com/ykropchik/translator-cpp-to-pascal/wiki/Рекомендации-по-кодированию)
